@@ -25,7 +25,7 @@ a:hover { color: #61602D; }
 /* Celular */
 @media (max-width: 760px) {
   nav { padding: 20px 18px 4px !important; }
-  nav > div { justify-content: center !important; }
+  nav > div { justify-content: center !important; gap: 4px 28px !important; letter-spacing: 0.14em !important; }
   .primeira-tela { height: auto !important; min-height: 0 !important; }
   .capa-foto { flex: none !important; height: 380px !important; }
 
