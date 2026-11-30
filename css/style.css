@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Perfectly Nineties";
+  src: url("../assets/fonts/PerfectlyNineties-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Perfectly Nineties";
+  src: url("../assets/fonts/PerfectlyNineties-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #FBF5EE; }
+img { max-width: 100%; }
+a { color: #90414D; }
+a:hover { color: #61602D; }
+
+/* Faixa que corre */
+.mq { display: flex; width: max-content; will-change: transform; }
+
+/* Celular */
+@media (max-width: 760px) {
+  nav { padding: 20px 18px 4px !important; }
+  nav > div { justify-content: center !important; }
+  .primeira-tela { height: auto !important; min-height: 0 !important; }
+  .capa-foto { flex: none !important; height: 380px !important; }
+
+  .colagem {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    grid-auto-rows: 38px !important;
+    grid-auto-flow: dense;
+    gap: 10px !important;
+  }
+  .colagem > * { grid-column: auto !important; grid-row: auto !important; }
+  .colagem .nota { display: none !important; }
+  .colagem > :nth-child(1) { grid-column: span 4 !important; grid-row: span 6 !important; }
+  .colagem > :nth-child(3) { grid-column: span 2 !important; grid-row: span 4 !important; }
+  .colagem > :nth-child(4) { grid-column: span 3 !important; grid-row: span 5 !important; }
+  .colagem > :nth-child(6) { grid-column: span 2 !important; grid-row: span 5 !important; }
+  .colagem > :nth-child(7) { grid-column: span 1 !important; grid-row: span 3 !important; }
+  .colagem > :nth-child(8) { grid-column: span 3 !important; grid-row: span 3 !important; }
+  .colagem > :nth-child(9) { grid-column: span 3 !important; grid-row: span 3 !important; }
+  .colagem > :nth-child(11) { grid-column: span 3 !important; grid-row: span 4 !important; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 28px 12px !important; }
+  .cards article > div:first-child { height: 160px !important; }
+  .cards h3 { font-size: 22px !important; }
+
+  section > div { padding-left: 20px !important; padding-right: 20px !important; }
+  footer { padding: 32px 20px 24px !important; }
+}
