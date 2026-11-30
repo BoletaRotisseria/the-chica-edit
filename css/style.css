@@ -24,8 +24,9 @@ a:hover { color: #61602D; }
 
 /* Celular */
 @media (max-width: 760px) {
-  nav { padding: 20px 18px 4px !important; }
-  nav > div { justify-content: center !important; gap: 4px 28px !important; letter-spacing: 0.14em !important; }
+  .topo { grid-template-columns: 1fr !important; padding: 18px 16px 8px !important; justify-items: center; }
+  .topo > h1, .topo > a { order: -1; }
+  .topo > div { justify-content: center !important; gap: 4px 24px !important; letter-spacing: 0.14em !important; }
   .primeira-tela { height: auto !important; min-height: 0 !important; }
   .capa-foto { flex: none !important; height: 380px !important; }
 
